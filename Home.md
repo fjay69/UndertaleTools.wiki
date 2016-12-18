@@ -38,7 +38,7 @@ Let’s take a look at what the utility has unpacked.
 
 Create a project in Game Maker: Studio. I usually load the default demo project.
 
-Create a new font. You must have the same font that you use in the game. Create it and choose the Font Family you want in the new font properties. Turn anti-aliasing and high quality off for it too look exactly like Undertale fonts.
+Create a new font. You must have the same font that you use in the game. Create it and choose the Font Family you want in the new font properties. Turn anti-aliasing and high quality off for pixel look.
 
 Click in the “+” symbol to change the font range and add the necessary symbols.
 
