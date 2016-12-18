@@ -56,6 +56,8 @@ The order of the parameters: the index of the replaced font, name of new font *.
 
 Use special tool for editing translate.strg.
 
+![strings editor](http://i83.fastpic.ru/big/2016/1218/a9/0e8a4d0bab86fa974f79ef214484d4a9.png)
+
 Everything is ready to be repacked with WinPack:
 
 `winpack D:\Undertale_data\ D:\Games\Undertale\data.win -tt`
