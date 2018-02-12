@@ -64,6 +64,7 @@ Everything is ready to be repacked with WinPack:
 `pause`
 
 Use -tt argument, if you using TranslaTale.
+Use -correctTXTR for new data.win format.
 
 Done!
 
