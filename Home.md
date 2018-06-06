@@ -2,17 +2,13 @@ Hello! My name is Freddy Jason, and I want to tell you how to add a new font to 
 
 We will need:
 
--Download this, it has the things for dumping and repacking. (UPDATED WITH NEEDED FILES)
+* These programs for dumping and repacking.
+* The game itself. This method is suitable for any game made in Game Maker.
+* Game Maker: Studio. You can get it for free via, Steam.
+* Graphics editor with support for alpha channel (transparency).
+* Straight arms.
 
-    The game itself. This method is suitable for any game made in Game Maker.
-
-    Game Maker: Studio. You can get it for free via, Steam.
-
-    Graphics editor with support for alpha channel (transparency).
-
-    Straight arms.
-
-IMPORTANT NOTE: If you use Translatale to translate the game, remember that the gmktool inside it wiil not be able to dump or repack files from the data.win after adding in the new fonts. So, translate what you want to test, including the special characters, before adding the new font. Also, if you use Translatale, you can skip step 10 and just let the “trasnlate.txt” file blank.
+IMPORTANT NOTE: If you use Translatale to translate the game, remember that the gmktool inside it will not be able to dump or repack files from the data.win after adding in the new fonts. So, translate what you want to test, including the special characters, before adding the new font. Also, if you use Translatale, you can skip step 10 and just let the “trasnlate.txt” file blank.
 
 Unpack the data.win file from Undertale using my utility WinExtract. To start it conveniently create a bat file. With this structure:
 
